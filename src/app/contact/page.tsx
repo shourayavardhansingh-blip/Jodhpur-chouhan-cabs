@@ -100,7 +100,7 @@ export default function ContactPage() {
                   <div>
                     <p className="font-semibold text-white">Website</p>
                     <p className="text-sand-light/75">
-                      [Final domain placeholder]
+                      [https://www.chouhanjodhpurcabs.in/]
                     </p>
                   </div>
                 </div>
